@@ -1,0 +1,4 @@
+interface:
+  display_name: "气象站定时刷新"
+  short_description: "采集校验公开市场资料并独立发布快照，支持气象站定时更新与失败排查"
+  default_prompt: "使用 $market-weather-refresh 采集并发布气象站最新有效结果。"
