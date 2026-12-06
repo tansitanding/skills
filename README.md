@@ -4,10 +4,10 @@
 
 | 目录 | 内容 |
 | --- | --- |
-| [投资](投资/股票分析策略合集.md) | 股票分析策略合集提炼，以及 [Codex 本地研究 skill](投资/market-weather-refresh/SKILL.md) |
+| [投资](投资/股票分析策略合集.md) | 股票分析策略合集提炼，以及 [投资研究助手](投资/investment-research/SKILL.md) |
 | [视频](视频/README.md) | 本地剪映 Vlog 与 ChatCut 小红书视频编辑技能 |
 
-投资目录包含研究摘要与可独立使用的 market-weather-refresh skill。视频目录保留各技能原有文件名和相对引用。
+投资目录包含研究摘要与不依赖刷新程序的 investment-research 知识型 skill。视频目录保留各技能原有文件名和相对引用。
 
 ## 使用视频技能
 

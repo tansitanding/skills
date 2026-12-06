@@ -1,0 +1,4 @@
+interface:
+  display_name: "投资研究助手"
+  short_description: "一句话调用股票与行业研究、估值比较、新闻情绪、机构分析和判断复盘"
+  default_prompt: "使用 $investment-research 分析我关心的投资问题，给出证据、风险和验证条件。"
