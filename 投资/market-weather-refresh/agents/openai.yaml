@@ -1,4 +1,4 @@
 interface:
-  display_name: "气象站定时刷新"
-  short_description: "采集校验公开市场资料并独立发布快照，支持气象站定时更新与失败排查"
-  default_prompt: "使用 $market-weather-refresh 采集并发布气象站最新有效结果。"
+  display_name: "Codex 投资研究"
+  short_description: "在本地定时采集并校验市场资料，生成研究简报与条件观察，不发布网页"
+  default_prompt: "使用 $market-weather-refresh 在 Codex 项目中生成最新本地投资研究简报。"
